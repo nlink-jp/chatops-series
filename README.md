@@ -14,6 +14,7 @@ This umbrella repository tracks them together as git submodules and hosts shared
 | [scat](https://github.com/nlink-jp/scat) | Slack CLI for services using bot credentials — posts, files, streams, channel invitations and scli-compatible exports |
 | [slack-router](https://github.com/nlink-jp/slack-router) | Slack Slash Command daemon — routes commands to local shell scripts via Socket Mode |
 | [md-to-slack](https://github.com/nlink-jp/md-to-slack) | Markdown → Slack Block Kit JSON filter — pipe into `swrite` to post formatted messages |
+| [slack-bot-mcp](https://github.com/nlink-jp/slack-bot-mcp) | MCP server for an AI agent to use Slack as its own bot, plus a Socket Mode watch for replies, reactions, mentions and DMs to its posts (JSON Lines or los) |
 | [slack-mcp-extender](https://github.com/nlink-jp/slack-mcp-extender) | Transparent proxy for the official Slack MCP — adds ext_ file upload/download tools under the user's own identity |
 
 ## Design Philosophy

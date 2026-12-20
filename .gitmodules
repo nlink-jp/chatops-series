@@ -16,3 +16,6 @@
 [submodule "slack-mcp-extender"]
 	path = slack-mcp-extender
 	url = https://github.com/nlink-jp/slack-mcp-extender.git
+[submodule "slack-bot-mcp"]
+	path = slack-bot-mcp
+	url = https://github.com/nlink-jp/slack-bot-mcp.git

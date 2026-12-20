@@ -21,7 +21,8 @@ chatops-series/
 ├── scat/           github.com/nlink-jp/scat            (Go — Slack CLI for services, bot token)
 ├── slack-router/   github.com/nlink-jp/slack-router    (Go — Slash Command daemon)
 ├── md-to-slack/    github.com/nlink-jp/md-to-slack    (Go — Markdown → Slack Block Kit)
-└── slack-mcp-extender/  github.com/nlink-jp/slack-mcp-extender  (Go — official Slack MCP proxy + upload tools; user-token by design)
+├── slack-mcp-extender/  github.com/nlink-jp/slack-mcp-extender  (Go — official Slack MCP proxy + upload tools; user-token by design)
+└── slack-bot-mcp/  github.com/nlink-jp/slack-bot-mcp  (Go — Slack MCP + watch for an AI agent as its own bot; bot token)
 ```
 
 ## Release checklist
